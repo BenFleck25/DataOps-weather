@@ -5,43 +5,46 @@
   },
   "weather": [
     {
-      "id": 804,
-      "main": "Clouds",
-      "description": "overcast clouds",
-      "icon": "04n"
+      "id": 500,
+      "main": "Rain",
+      "description": "light rain",
+      "icon": "10n"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 9.72,
-    "feels_like": 8.37,
-    "temp_min": 8.43,
-    "temp_max": 10.6,
-    "pressure": 990,
-    "humidity": 72,
-    "sea_level": 990,
-    "grnd_level": 989
+    "temp": 8.57,
+    "feels_like": 5.06,
+    "temp_min": 8.03,
+    "temp_max": 9.56,
+    "pressure": 982,
+    "humidity": 80,
+    "sea_level": 982,
+    "grnd_level": 981
   },
-  "visibility": 7865,
+  "visibility": 4443,
   "wind": {
-    "speed": 2.68,
-    "deg": 199,
-    "gust": 4.47
+    "speed": 7.15,
+    "deg": 159,
+    "gust": 12.96
+  },
+  "rain": {
+    "1h": 0.34
   },
   "clouds": {
     "all": 100
   },
-  "dt": 1797624899,
+  "dt": 1797641829,
   "sys": {
     "type": 2,
     "id": 2008636,
     "country": "GB",
-    "sunrise": 1797580937,
-    "sunset": 1797609571
+    "sunrise": 1797667376,
+    "sunset": 1797695989
   },
   "timezone": 0,
   "id": 2639996,
   "name": "Portsmouth",
   "cod": 200,
-  "_last_updated_utc": "2026-12-18T20:14:59.779Z"
+  "_last_updated_utc": "2026-12-19T00:58:17.900Z"
 }
