@@ -8,30 +8,30 @@
       "id": 802,
       "main": "Clouds",
       "description": "scattered clouds",
-      "icon": "03d"
+      "icon": "03n"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 10.3,
-    "feels_like": 9.37,
-    "temp_min": 9.98,
-    "temp_max": 11.23,
-    "pressure": 1022,
-    "humidity": 76,
-    "sea_level": 1022,
-    "grnd_level": 1022
+    "temp": 7.94,
+    "feels_like": 6.25,
+    "temp_min": 6.21,
+    "temp_max": 8.93,
+    "pressure": 1024,
+    "humidity": 71,
+    "sea_level": 1024,
+    "grnd_level": 1024
   },
   "visibility": 10000,
   "wind": {
     "speed": 2.68,
-    "deg": 293,
+    "deg": 285,
     "gust": 5.36
   },
   "clouds": {
-    "all": 41
+    "all": 39
   },
-  "dt": 1798448813,
+  "dt": 1798489586,
   "sys": {
     "type": 2,
     "id": 2008636,
@@ -43,5 +43,5 @@
   "id": 2639996,
   "name": "Portsmouth",
   "cod": 200,
-  "_last_updated_utc": "2026-12-28T09:06:53.249Z"
+  "_last_updated_utc": "2026-12-28T20:29:49.595Z"
 }
