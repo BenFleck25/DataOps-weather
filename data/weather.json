@@ -5,36 +5,36 @@
   },
   "weather": [
     {
-      "id": 501,
+      "id": 500,
       "main": "Rain",
-      "description": "moderate rain",
-      "icon": "10n"
+      "description": "light rain",
+      "icon": "10d"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 6.37,
-    "feels_like": 4.38,
-    "temp_min": 5.1,
-    "temp_max": 7.82,
-    "pressure": 990,
-    "humidity": 77,
-    "sea_level": 990,
-    "grnd_level": 988
+    "temp": 3.35,
+    "feels_like": -0.91,
+    "temp_min": 2.62,
+    "temp_max": 3.89,
+    "pressure": 982,
+    "humidity": 79,
+    "sea_level": 982,
+    "grnd_level": 981
   },
-  "visibility": 2783,
+  "visibility": 5238,
   "wind": {
-    "speed": 2.68,
-    "deg": 156,
-    "gust": 4.47
+    "speed": 5.36,
+    "deg": 344,
+    "gust": 9.83
   },
   "rain": {
-    "1h": 1.82
+    "1h": 0.45
   },
   "clouds": {
     "all": 100
   },
-  "dt": 1798778802,
+  "dt": 1798812854,
   "sys": {
     "type": 2,
     "id": 2008636,
@@ -46,5 +46,5 @@
   "id": 2639996,
   "name": "Portsmouth",
   "cod": 200,
-  "_last_updated_utc": "2027-01-01T04:50:09.546Z"
+  "_last_updated_utc": "2027-01-01T14:16:15.420Z"
 }
